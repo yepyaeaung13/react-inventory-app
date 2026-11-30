@@ -16,6 +16,9 @@ showcase is preserved as a teaching "before" example at
 Styling is Tailwind CSS v4 (configured in `vite.config.ts` and `src/index.css`).
 Dark mode follows the `.dark` class toggled in the header, not the OS setting.
 
+See [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) for the color/typography/spacing tokens,
+component API, state flow and contributor conventions.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
